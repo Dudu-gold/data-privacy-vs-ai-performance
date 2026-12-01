@@ -1,0 +1,13 @@
+cff-version: 1.2.0
+title: "Balancing Data Privacy and AI Performance in Predictive Analytics"
+message: "If you use this software, please cite it as below."
+authors:
+  - family-names: "Duduyemi"
+    given-names: "Olalekan"
+    affiliation: "Joseph Ayo Babalola University"
+license: MIT
+repository-code: "https://github.com/Dudu-gold/data-privacy-vs-ai-performance"
+keywords:
+  - differential privacy
+  - k-anonymity
+  - healthcare AI
